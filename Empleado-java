@@ -26,4 +26,26 @@ public class Empleado {
     public String toString() {
         return nombre + " - " + cargo + " (Salario: $" + salario + ")";
     }
+
+  // Setters
+    public void setCargo(String cargo) {
+        this.cargo = cargo;
+    }
+    
+    public void setSalario(double salario) {
+        if (salario >= 0) {
+            this.salario = salario;
+        }
+    }
+    
+    // Método para calcular salario anual
+    public double calcularSalarioAnual() {
+        return salario * 12;
+    }
+    
+    // Método para aplicar aumento
+    public void aplicarAumento(double porcentaje) {
+        salario = salario * (1 + porcentaje / 100);
+    }
+
 }
